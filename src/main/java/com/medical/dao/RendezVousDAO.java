@@ -38,8 +38,7 @@ public class RendezVousDAO {
     public List<RendezVous> findByMedecin(Long medecinId) {
         
     }
-
-    pub 
+ 
 
     public List<RendezVous> findByDateRange(LocalDate startDate, LocalDate endDate) {
        
