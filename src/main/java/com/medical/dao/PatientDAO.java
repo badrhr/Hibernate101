@@ -41,7 +41,7 @@ public class PatientDAO {
     // Get patient with rendez-vous and consultations
     public Optional<Patient> findWithFullDetails(Long id) {
      
-        }
+        
     }
 
     // Count patients
